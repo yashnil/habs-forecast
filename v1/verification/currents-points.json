@@ -1,0 +1,338 @@
+{
+  "manifest_generated_at": "2026-12-19T05:15:54Z",
+  "live_source_comparison": true,
+  "summary": {
+    "hourly_layers_new": 12,
+    "hourly_layers_checked": 2,
+    "checks": 16,
+    "settle_hours": 6,
+    "unsettled_hours_not_sampled": 0,
+    "cells_asked_again": 0,
+    "time_budget_s": 600,
+    "failures": 0,
+    "unverifiable_upstream_unreachable": 0,
+    "all_passed": true
+  },
+  "rows": [
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "value",
+      "row": 1,
+      "col": 392,
+      "lat": 32.42558,
+      "lon": -117.325557,
+      "u": 0.13001,
+      "v": -0.10002,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        32.42558,
+        -117.325554
+      ],
+      "source_cell_matches": true,
+      "source_u": 0.13,
+      "source_v": -0.1,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "value",
+      "row": 69,
+      "col": 347,
+      "lat": 33.64822,
+      "lon": -118.262538,
+      "u": 0.08003,
+      "v": 0.01999,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        33.64822,
+        -118.262535
+      ],
+      "source_cell_matches": true,
+      "source_u": 0.08,
+      "source_v": 0.02,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "value",
+      "row": 94,
+      "col": 241,
+      "lat": 34.09772,
+      "lon": -120.469648,
+      "u": -0.14,
+      "v": 0.16999,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        34.09772,
+        -120.46964
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.14,
+      "source_v": 0.17,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "value",
+      "row": 124,
+      "col": 222,
+      "lat": 34.63712,
+      "lon": -120.865262,
+      "u": -0.12001,
+      "v": 0.13001,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        34.63712,
+        -120.86526
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.12,
+      "source_v": 0.13,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "value",
+      "row": 230,
+      "col": 163,
+      "lat": 36.543,
+      "lon": -122.093748,
+      "u": -0.13001,
+      "v": 0.11002,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        36.543,
+        -122.09374
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.13,
+      "source_v": 0.11,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "value",
+      "row": 342,
+      "col": 101,
+      "lat": 38.55676,
+      "lon": -123.384699,
+      "u": -0.09003,
+      "v": 0.10002,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        38.55676,
+        -123.3847
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.09,
+      "source_v": 0.1,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "no_value",
+      "row": 0,
+      "col": 0,
+      "lat": 32.4076,
+      "lon": -125.4877,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        32.4076,
+        -125.4877
+      ],
+      "source_cell_matches": true,
+      "dropped_correctly": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T16Z",
+      "time": "2026-12-18T16:00:00Z",
+      "kind": "no_value",
+      "row": 539,
+      "col": 407,
+      "lat": 42.09882,
+      "lon": -117.01323,
+      "verified_against": "hfradar_uswc_2km",
+      "source_cell": [
+        42.09882,
+        -117.01323
+      ],
+      "source_cell_matches": true,
+      "dropped_correctly": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "value",
+      "row": 1,
+      "col": 392,
+      "lat": 32.42558,
+      "lon": -117.325557,
+      "u": -0.15,
+      "v": 0.03998,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        32.42558,
+        -117.325554
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.15,
+      "source_v": 0.04,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "value",
+      "row": 68,
+      "col": 351,
+      "lat": 33.63024,
+      "lon": -118.17925,
+      "u": 0.00999,
+      "v": -0.12001,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        33.63024,
+        -118.179245
+      ],
+      "source_cell_matches": true,
+      "source_u": 0.01,
+      "source_v": -0.12,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "value",
+      "row": 91,
+      "col": 228,
+      "lat": 34.04378,
+      "lon": -120.740331,
+      "u": -0.30999,
+      "v": 0.09003,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        34.04378,
+        -120.740326
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.31,
+      "source_v": 0.09,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "value",
+      "row": 119,
+      "col": 198,
+      "lat": 34.54722,
+      "lon": -121.364985,
+      "u": -0.03998,
+      "v": -0.29,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        34.54722,
+        -121.36498
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.04,
+      "source_v": -0.29,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "value",
+      "row": 220,
+      "col": 148,
+      "lat": 36.3632,
+      "lon": -122.406075,
+      "u": -0.00999,
+      "v": 0.14,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        36.3632,
+        -122.406075
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.01,
+      "source_v": 0.14,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "value",
+      "row": 343,
+      "col": 98,
+      "lat": 38.57474,
+      "lon": -123.447164,
+      "u": -0.02998,
+      "v": 0.15,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        38.57474,
+        -123.44716
+      ],
+      "source_cell_matches": true,
+      "source_u": -0.03,
+      "source_v": 0.15,
+      "source_matches": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "no_value",
+      "row": 0,
+      "col": 0,
+      "lat": 32.4076,
+      "lon": -125.4877,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        32.4076,
+        -125.4877
+      ],
+      "source_cell_matches": true,
+      "dropped_correctly": true,
+      "status": "pass"
+    },
+    {
+      "layer_id": "hfr2km_currents_20261218T05Z",
+      "time": "2026-12-18T05:00:00Z",
+      "kind": "no_value",
+      "row": 539,
+      "col": 407,
+      "lat": 42.09882,
+      "lon": -117.01323,
+      "verified_against": "ucsdHfrW2",
+      "source_cell": [
+        42.09882,
+        -117.01323
+      ],
+      "source_cell_matches": true,
+      "dropped_correctly": true,
+      "status": "pass"
+    }
+  ]
+}

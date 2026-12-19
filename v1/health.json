@@ -1,0 +1,367 @@
+{
+ "schema": "coastwatch-health-1",
+ "evaluated_at": "2026-12-19T05:41:28Z",
+ "pipeline_run_id": "50447804340",
+ "thresholds": {
+  "min_consecutive_failures": 3,
+  "olci_max_age_days": 4,
+  "viirs_max_age_days": 5,
+  "platform_max_age_days": 5,
+  "coverage_drop": 0.3,
+  "charm_max_age_days": 2,
+  "hfr_max_age_hours": 18,
+  "hfr_coverage_drop": 0.5,
+  "publish_max_age_hours": 14,
+  "success_budget_hours": {
+   "charm": 30,
+   "satellite_chl": 30,
+   "gibs_chl": 36,
+   "hf_radar": 18,
+   "official": 30,
+   "calhabmap": 48,
+   "port_intel": 30
+  },
+  "outage_min_sources": 2,
+  "intermittent_window": 10,
+  "intermittent_min_runs": 3
+ },
+ "sources": {
+  "charm": {
+   "outcome": "updated",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": null
+  },
+  "gibs_chl": {
+   "outcome": "updated",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": null
+  },
+  "satellite_chl": {
+   "outcome": "partial",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 2,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": "viirs750: no scenes in the last 7 days; S-NPP fallback: viirs750: no scenes in the last 7 days"
+  },
+  "hf_radar": {
+   "outcome": "partial",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 1,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": "hfradar_uswc_2km 2026-12-18T17:00:00Z..2026-12-18T22:00:00Z: Failed after 4 attempts: https://dods.ndbc.noaa.gov/thredds/dodsC/hfradar_uswc_2km.dods?u%5B2179:1:2184%5D%5B120:1:659%5D%5B234:1:641%5D,v%5B2179:1:2184%5D%5B120:1:659%5D%5B234:1:641%5D,hdop%5B2179:1:2184%5D%5B120:1:659%5D%5B234:1:641%5D,n"
+  },
+  "cdfw_ports": {
+   "outcome": "updated",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": null
+  },
+  "official": {
+   "outcome": "updated",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": null
+  },
+  "port_intel": {
+   "outcome": "partial",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": null
+  },
+  "calhabmap": {
+   "outcome": "updated",
+   "consecutive_failures": 0,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "error": null
+  },
+  "foss_landings": {
+   "outcome": "failed",
+   "consecutive_failures": 39,
+   "consecutive_degraded": 0,
+   "last_success_at": "2026-10-27T12:15:06Z",
+   "error": "FOSS landings unavailable: Failed after 4 attempts: https://apps-st.fisheries.noaa.gov/ods/foss/landings/?q=%7B%22state_name%22%3A%22CALIFORNIA%22%2C%22year%22%3A2015%2C%22collection%22%3A%22Commercial%22%7D&limit=1000&offset=0 (HTTP Error 503: Service Unavailable)"
+  }
+ },
+ "freshness": {
+  "charm": {
+   "title": "C-HARM v3.1 harmful algal bloom forecast",
+   "outcome": "updated",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "issued_date",
+   "newest_date": "2026-11-05",
+   "age_days": 44,
+   "state": "historical",
+   "coverage": {
+    "valid_fraction": 0.562237
+   }
+  },
+  "gibs_chl": {
+   "title": "NASA GIBS satellite chlorophyll",
+   "outcome": "updated",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "observed_date",
+   "newest_date": "2026-12-18",
+   "age_days": 1,
+   "state": "current"
+  },
+  "satellite_chl": {
+   "title": "Satellite chlorophyll-a: Sentinel-3 OLCI 300 m (VIIRS 750 m fallback)",
+   "outcome": "partial",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "observed_date",
+   "newest_date": "2026-12-17",
+   "age_days": 2,
+   "state": "current",
+   "coverage": {
+    "olci300_chl_latest": {
+     "observed_fraction": 0.9807,
+     "observed_date": "2026-12-17"
+    },
+    "viirs750_chl_latest": {
+     "observed_fraction": 0.4469,
+     "observed_date": "2026-12-10"
+    }
+   }
+  },
+  "hf_radar": {
+   "title": "Observed surface currents: HF radar 2 km (HFRNet), hourly and 24-hour mean",
+   "outcome": "partial",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "observed_date",
+   "newest_date": "2026-12-18",
+   "age_days": 1,
+   "state": "current",
+   "coverage": {
+    "newest_hour": "2026-12-18T16:00:00Z",
+    "n_valid": 11229
+   },
+   "age_hours": 14
+  },
+  "cdfw_ports": {
+   "title": "CDFW landing ports (ds3081)",
+   "outcome": "updated",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "valid_date",
+   "newest_date": "2026-12-19",
+   "age_days": 0,
+   "state": "current"
+  },
+  "official": {
+   "title": "Official closures and advisories (CDFW, CDPH)",
+   "outcome": "updated",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "reviewed_date",
+   "newest_date": "2026-10-08",
+   "age_days": 72,
+   "state": "historical"
+  },
+  "port_intel": {
+   "title": "Port summaries (C-HARM, satellite chlorophyll, official notices)",
+   "outcome": "partial",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "valid_date",
+   "newest_date": "2026-12-19",
+   "age_days": 0,
+   "state": "current"
+  },
+  "calhabmap": {
+   "title": "CalHABMAP shore-station measurements (domoic acid, Pseudo-nitzschia)",
+   "outcome": "updated",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "observed_date",
+   "newest_date": "2026-12-16",
+   "age_days": 3,
+   "state": "current"
+  },
+  "foss_landings": {
+   "title": "Historical fisheries exposure (NOAA FOSS landings, BLS CPI-U)",
+   "outcome": "failed",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-10-27T12:15:06Z",
+   "basis": "valid_date",
+   "newest_date": "2024-12-31",
+   "age_days": 718,
+   "state": "current"
+  },
+  "satellite_chl:olci300": {
+   "title": "Sentinel-3 OLCI 300 m (Sentinel-3A, Sentinel-3B)",
+   "outcome": "updated",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-19T05:15:54Z",
+   "basis": "observed_date",
+   "newest_date": "2026-12-17",
+   "age_days": 2,
+   "state": "current",
+   "coverage": {
+    "observed_fraction": 0.9807,
+    "platforms_last_seen": {
+     "Sentinel-3A": "2026-12-17",
+     "Sentinel-3B": "2026-12-17"
+    }
+   }
+  },
+  "satellite_chl:viirs750": {
+   "title": "VIIRS 750 m (VIIRS, NOAA-21, NOAA-20)",
+   "outcome": "failed",
+   "last_attempt_at": "2026-12-19T05:15:54Z",
+   "last_success_at": "2026-12-17T13:09:39Z",
+   "basis": "observed_date",
+   "newest_date": "2026-12-10",
+   "age_days": 9,
+   "state": "historical",
+   "coverage": {
+    "observed_fraction": 0.4469,
+    "platforms_last_seen": {
+     "VIIRS": "2026-12-10",
+     "NOAA-21": "2026-12-10",
+     "NOAA-20": "2026-12-10",
+     "S-NPP": "2026-11-12"
+    }
+   }
+  }
+ },
+ "failing_hosts": {},
+ "failing_hosts_history": [
+  {
+   "at": "2026-12-07T08:48:27Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-08T18:47:29Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-10T23:08:51Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-11T15:30:38Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-13T04:46:25Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-16T21:11:36Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-17T06:28:42Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-17T13:31:02Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-18T05:45:43Z",
+   "hosts": []
+  },
+  {
+   "at": "2026-12-19T05:41:28Z",
+   "hosts": []
+  }
+ ],
+ "charm_input": {
+  "satellite": "S-NPP",
+  "platform": "VIIRS",
+  "product_name": "C-HARM v3.1 model output with SNPP VIIRS and WCOFS data",
+  "product_version": "3.1"
+ },
+ "hfr_regions_last_covered": {
+  "mendocino_sonoma": "2026-12-19T05:41:28Z",
+  "sf_bay_farallones": "2026-12-19T05:41:28Z",
+  "monterey_bay": "2026-12-19T05:41:28Z",
+  "central_coast": "2026-12-19T05:41:28Z",
+  "southern_california": "2026-12-19T05:41:28Z"
+ },
+ "satellite_products": {
+  "olci300": {
+   "consecutive_failures": 0,
+   "platform_last_seen": {
+    "Sentinel-3A": "2026-12-17",
+    "Sentinel-3B": "2026-12-17"
+   },
+   "coverage_history": [
+    0.7379,
+    0.6772,
+    0.7669,
+    0.6318,
+    0.7163,
+    0.8797,
+    0.9681,
+    0.9681,
+    0.9667,
+    0.9807
+   ]
+  },
+  "viirs750": {
+   "consecutive_failures": 2,
+   "platform_last_seen": {
+    "VIIRS": "2026-12-10",
+    "NOAA-21": "2026-12-10",
+    "NOAA-20": "2026-12-10",
+    "S-NPP": "2026-11-12"
+   },
+   "coverage_history": [
+    0.7996,
+    0.6775,
+    0.6775,
+    0.7696,
+    0.4233,
+    0.4019,
+    0.4019,
+    0.6782,
+    0.4469,
+    0.4469
+   ]
+  }
+ },
+ "alerts": [
+  {
+   "key": "satellite_stale:viirs750_chl_latest",
+   "kind": "satellite_stale",
+   "message": "VIIRS 750 m: newest observation 2026-12-10 is 9 days old (alert above 5).",
+   "since": "2026-12-08T18:47:29Z"
+  },
+  {
+   "key": "data_stale:charm",
+   "kind": "data_stale",
+   "message": "C-HARM forecast: newest issued date 2026-11-05 is 44 days old, historical by its own policy (current up to 1 d); the source has published nothing newer.",
+   "since": "2026-11-05T07:10:06Z"
+  },
+  {
+   "key": "charm_input_ageing",
+   "kind": "charm_input_ageing",
+   "message": "C-HARM runs after 2026-11-02 still declare S-NPP as their input ({'satellite': 'S-NPP', 'platform': 'VIIRS', 'product_name': 'C-HARM v3.1 model output with SNPP VIIRS and WCOFS data', 'product_version': '3.1'}); NASA ended S-NPP data then, so the input may be ageing or stale.",
+   "since": "2026-11-02T16:15:45Z"
+  },
+  {
+   "key": "publish_stale",
+   "kind": "publish_stale",
+   "message": "The previously published dataset was 24 h old when this run started (runs are every 6 h).",
+   "since": "2026-12-18T05:45:43Z"
+  }
+ ],
+ "new_alerts": [],
+ "cleared_alerts": [
+  "hfr_coverage_drop"
+ ]
+}
